@@ -425,7 +425,6 @@ header .navbar.sticky-active .ev-brand-text small {
     height: 100%;
     box-shadow: 0 10px 28px rgba(0, 0, 0, 0.05);
 }
-
 /* === ENVISION GRC SOUTH AFRICA OVERRIDES START === */
 :root {
     --primary-font: 'Space Grotesk', sans-serif;
@@ -439,65 +438,98 @@ p, li, a, span, div, label, input, select, textarea, button,
     font-family: 'Space Grotesk', sans-serif;
 }
 
-/* Brand lockup: [EV Logo] | Envision GRC South Africa */
-.ev-brand-lockup {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
+/* Expanded Brand Lockup: [EV Logo] | (bold black line) Envision GRC South Africa */
+header .navbar-brand.ev-brand-lockup,
+footer .ev-brand-lockup {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 7px 14px 7px 10px !important;
+    margin: 10px 0 !important;
+    background: #ffffff !important;
+    border-radius: 8px;
     text-decoration: none;
     white-space: nowrap;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+    transition: box-shadow 0.2s ease, background 0.2s ease;
+}
+header.sticky .navbar .navbar-brand.ev-brand-lockup,
+header.sticky-active .navbar .navbar-brand.ev-brand-lockup,
+header .navbar.sticky-active .navbar-brand.ev-brand-lockup {
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 4px 0 !important;
 }
 .ev-brand-lockup img {
-    height: 40px;
-    width: auto;
-    max-height: 40px !important;
-    border-radius: 6px;
-    background: #ffffff;
-    padding: 3px;
+    height: 54px !important;
+    max-height: 54px !important;
+    width: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-radius: 4px;
     display: block !important;
     opacity: 1 !important;
     visibility: visible !important;
 }
 .ev-brand-pipe {
-    display: inline-block;
-    width: 1.5px;
-    height: 28px;
-    background: rgba(255, 255, 255, 0.45);
+    display: inline-block !important;
+    width: 3px !important;
+    height: 46px !important;
+    background-color: #000000 !important;
+    border-radius: 1px;
     flex-shrink: 0;
 }
 .ev-brand-text {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 16px;
-    font-weight: 700;
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
     letter-spacing: -0.02em;
-    line-height: 1.15;
-    color: #ffffff;
+    line-height: 1.15 !important;
+    color: #111111 !important;
     text-align: left;
 }
 .ev-brand-text small {
     display: block;
-    font-size: 10.5px;
-    font-weight: 600;
+    font-size: 11px !important;
+    font-weight: 700 !important;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--base-color);
+    color: #313e3b !important;
     margin-top: 2px;
 }
 
-header.sticky .navbar .ev-brand-text,
-header.sticky-active .navbar .ev-brand-text,
-header .navbar.sticky-active .ev-brand-text {
-    color: var(--dark-gray);
+/* Prevent fixed-height hero sections from clipping bottom white headings */
+.egrc-home-hero {
+    min-height: 100vh;
+    height: auto !important;
+    padding-top: 135px !important;
+    padding-bottom: 75px !important;
 }
-header.sticky .navbar .ev-brand-pipe,
-header.sticky-active .navbar .ev-brand-pipe,
-header .navbar.sticky-active .ev-brand-pipe {
-    background: rgba(49, 62, 59, 0.3);
+.egrc-page-hero {
+    min-height: 410px;
+    height: auto !important;
+    padding-top: 155px !important;
+    padding-bottom: 85px !important;
 }
-header.sticky .navbar .ev-brand-text small,
-header.sticky-active .navbar .ev-brand-text small,
-header .navbar.sticky-active .ev-brand-text small {
-    color: #5b6865;
+.egrc-page-hero .egrc-hero-row {
+    height: auto !important;
+    min-height: 170px;
+}
+.egrc-page-hero h1 {
+    font-size: 21px !important;
+    line-height: 1.3 !important;
+    margin-bottom: 14px !important;
+}
+.egrc-page-hero h2 {
+    font-size: clamp(28px, 3.6vw, 46px) !important;
+    line-height: 1.22 !important;
+    margin: 0 !important;
+    color: #ffffff !important;
+}
+
+/* Extra clearance above overlapping footer CTA bar */
+.egrc-pre-footer {
+    padding-bottom: 165px !important;
 }
 
 .egrc-bbbee-pill {
@@ -540,6 +572,7 @@ header .navbar.sticky-active .ev-brand-text small {
     box-shadow: 0 14px 36px rgba(49, 62, 59, 0.08);
 }
 
+/* Core Services blocks & properly aligned list items */
 .egrc-service-block {
     background: #ffffff;
     border: 1px solid rgba(49, 62, 59, 0.1);
@@ -547,12 +580,44 @@ header .navbar.sticky-active .ev-brand-text small {
     padding: 40px;
     margin-bottom: 36px;
     box-shadow: 0 12px 32px rgba(49, 62, 59, 0.05);
-    scroll-margin-top: 110px;
+    scroll-margin-top: 120px;
 }
 .egrc-service-block.is-featured {
     border: 1.5px solid #313e3b;
     background: linear-gradient(180deg, #fcfdf5 0%, #ffffff 100%);
 }
+.egrc-service-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.egrc-service-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #4f5b58;
+}
+.egrc-service-list li:last-child {
+    margin-bottom: 0;
+}
+.egrc-service-list li > i {
+    flex-shrink: 0;
+    margin-top: 4px;
+    font-size: 16px;
+    color: var(--dark-gray);
+}
+.egrc-service-list li > div {
+    flex: 1;
+    min-width: 0;
+}
+.egrc-service-list li strong {
+    color: var(--dark-gray);
+    font-weight: 700;
+}
+
 .egrc-diagram-card {
     background: #f8faf9;
     border: 1px solid rgba(49, 62, 59, 0.12);
@@ -656,7 +721,11 @@ header .navbar.sticky-active .ev-brand-text small {
 
 @media (max-width: 767px) {
     .egrc-service-block { padding: 26px 20px; }
-    .ev-brand-text { font-size: 14px; }
-    .ev-brand-lockup img { height: 34px; max-height: 34px !important; }
+    .egrc-page-hero { padding-top: 130px !important; padding-bottom: 65px !important; min-height: 340px; }
+    .egrc-pre-footer { padding-bottom: 130px !important; }
+    .ev-brand-lockup img { height: 42px !important; max-height: 42px !important; }
+    .ev-brand-pipe { height: 36px !important; }
+    .ev-brand-text { font-size: 15px !important; }
+    .ev-brand-text small { font-size: 9.5px !important; }
 }
 /* === ENVISION GRC SOUTH AFRICA OVERRIDES END === */
