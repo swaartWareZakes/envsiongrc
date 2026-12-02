@@ -319,3 +319,344 @@ footer ul li {
     	line-height: 28px;
 	}
 }
+/* ===================================
+   Envision GRC South Africa Overrides
+====================================== */
+:root {
+    --primary-font: 'Space Grotesk', sans-serif;
+    --alt-font: 'Space Grotesk', sans-serif;
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+p, li, a, input, select, textarea, button,
+.btn, .nav-link, .form-control, .form-select {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Brand lockup: [EV Logo] | Envision GRC South Africa */
+.ev-brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.ev-brand-lockup img {
+    height: 38px;
+    width: auto;
+    max-height: 38px;
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 3px;
+}
+
+.ev-brand-pipe {
+    display: inline-block;
+    width: 1.5px;
+    height: 26px;
+    background: rgba(255, 255, 255, 0.45);
+    flex-shrink: 0;
+}
+
+.ev-brand-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    color: #ffffff;
+}
+
+.ev-brand-text small {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--base-color);
+}
+
+/* Flip lockup text dark when navbar becomes sticky/white */
+header.sticky .navbar .ev-brand-text,
+header .navbar.sticky-active .ev-brand-text {
+    color: var(--dark-gray);
+}
+header.sticky .navbar .ev-brand-pipe,
+header .navbar.sticky-active .ev-brand-pipe {
+    background: rgba(49, 62, 59, 0.3);
+}
+header.sticky .navbar .ev-brand-text small,
+header .navbar.sticky-active .ev-brand-text small {
+    color: var(--medium-gray);
+}
+
+/* Service diagram gallery cards */
+.egrc-diagram-card {
+    background: #ffffff;
+    border: 1px solid rgba(49, 62, 59, 0.1);
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.egrc-diagram-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.1);
+}
+.egrc-diagram-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+/* Spaced regulations cards */
+.egrc-reg-grid {
+    --bs-gutter-x: 2.5rem;
+    --bs-gutter-y: 2.5rem;
+}
+.egrc-reg-card {
+    background: #ffffff;
+    border: 1px solid rgba(49, 62, 59, 0.08);
+    border-radius: 10px;
+    padding: 42px 36px;
+    height: 100%;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.05);
+}
+
+/* === ENVISION GRC SOUTH AFRICA OVERRIDES START === */
+:root {
+    --primary-font: 'Space Grotesk', sans-serif;
+    --alt-font: 'Space Grotesk', sans-serif;
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+p, li, a, span, div, label, input, select, textarea, button,
+.btn, .nav-link, .form-control, .form-select {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Brand lockup: [EV Logo] | Envision GRC South Africa */
+.ev-brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.ev-brand-lockup img {
+    height: 40px;
+    width: auto;
+    max-height: 40px !important;
+    border-radius: 6px;
+    background: #ffffff;
+    padding: 3px;
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+.ev-brand-pipe {
+    display: inline-block;
+    width: 1.5px;
+    height: 28px;
+    background: rgba(255, 255, 255, 0.45);
+    flex-shrink: 0;
+}
+.ev-brand-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    color: #ffffff;
+    text-align: left;
+}
+.ev-brand-text small {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--base-color);
+    margin-top: 2px;
+}
+
+header.sticky .navbar .ev-brand-text,
+header.sticky-active .navbar .ev-brand-text,
+header .navbar.sticky-active .ev-brand-text {
+    color: var(--dark-gray);
+}
+header.sticky .navbar .ev-brand-pipe,
+header.sticky-active .navbar .ev-brand-pipe,
+header .navbar.sticky-active .ev-brand-pipe {
+    background: rgba(49, 62, 59, 0.3);
+}
+header.sticky .navbar .ev-brand-text small,
+header.sticky-active .navbar .ev-brand-text small,
+header .navbar.sticky-active .ev-brand-text small {
+    color: #5b6865;
+}
+
+.egrc-bbbee-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(213, 213, 43, 0.16);
+    border: 1px solid rgba(213, 213, 43, 0.45);
+    color: #d5d52b;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+.egrc-tag-expanded {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #313e3b;
+    color: #d5d52b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.egrc-illus-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 24px;
+}
+.egrc-illus-light {
+    background: #ffffff;
+    border: 1px solid rgba(49, 62, 59, 0.1);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 14px 36px rgba(49, 62, 59, 0.08);
+}
+
+.egrc-service-block {
+    background: #ffffff;
+    border: 1px solid rgba(49, 62, 59, 0.1);
+    border-radius: 12px;
+    padding: 40px;
+    margin-bottom: 36px;
+    box-shadow: 0 12px 32px rgba(49, 62, 59, 0.05);
+    scroll-margin-top: 110px;
+}
+.egrc-service-block.is-featured {
+    border: 1.5px solid #313e3b;
+    background: linear-gradient(180deg, #fcfdf5 0%, #ffffff 100%);
+}
+.egrc-diagram-card {
+    background: #f8faf9;
+    border: 1px solid rgba(49, 62, 59, 0.12);
+    border-radius: 10px;
+    padding: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.egrc-diagram-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(49, 62, 59, 0.12);
+}
+.egrc-diagram-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 6px;
+    cursor: zoom-in;
+}
+.egrc-diagram-caption {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--dark-gray);
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.egrc-reg-grid {
+    --bs-gutter-x: 2.5rem;
+    --bs-gutter-y: 2.5rem;
+}
+.egrc-reg-card {
+    background: #ffffff;
+    border: 1px solid rgba(49, 62, 59, 0.1);
+    border-radius: 12px;
+    padding: 40px 34px;
+    height: 100%;
+    box-shadow: 0 10px 28px rgba(49, 62, 59, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.egrc-reg-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 38px rgba(49, 62, 59, 0.1);
+}
+
+.egrc-leader-card {
+    background: #ffffff;
+    border: 1px solid rgba(49, 62, 59, 0.1);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(49, 62, 59, 0.08);
+}
+.egrc-portrait-placeholder {
+    min-height: 360px;
+    background: linear-gradient(145deg, #313e3b 0%, #19493e 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    padding: 36px;
+    text-align: center;
+}
+.egrc-monogram-circle {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    background: rgba(213, 213, 43, 0.18);
+    border: 2px solid #d5d52b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    font-weight: 700;
+    color: #d5d52b;
+    letter-spacing: -0.03em;
+    margin-bottom: 18px;
+}
+
+.egrc-select {
+    appearance: auto;
+    background-color: #ffffff;
+    border: 1px solid rgba(49, 62, 59, 0.2);
+    border-radius: 6px;
+    padding: 13px 16px;
+    font-size: 15px;
+    color: var(--dark-gray);
+}
+.egrc-select:focus {
+    border-color: var(--dark-gray);
+    box-shadow: 0 0 0 3px rgba(49, 62, 59, 0.1);
+    outline: none;
+}
+
+@media (max-width: 767px) {
+    .egrc-service-block { padding: 26px 20px; }
+    .ev-brand-text { font-size: 14px; }
+    .ev-brand-lockup img { height: 34px; max-height: 34px !important; }
+}
+/* === ENVISION GRC SOUTH AFRICA OVERRIDES END === */
