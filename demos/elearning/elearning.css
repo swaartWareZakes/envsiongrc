@@ -729,3 +729,90 @@ header .navbar.sticky-active .navbar-brand.ev-brand-lockup {
     .ev-brand-text small { font-size: 9.5px !important; }
 }
 /* === ENVISION GRC SOUTH AFRICA OVERRIDES END === */
+
+/* === ENVISION V3 UPDATES START === */
+/* Header brand lockup with tagline directly underneath in EV logo teal-blue */
+header .navbar-brand.ev-brand-lockup {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
+    padding: 8px 14px 8px 10px !important;
+}
+.ev-brand-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+.ev-brand-tagline {
+    display: block;
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-size: 10.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.015em;
+    line-height: 1.25 !important;
+    color: #006680 !important; /* EV logo deep teal-blue */
+    white-space: normal;
+}
+header.sticky .navbar .navbar-brand.ev-brand-lockup,
+header.sticky-active .navbar .navbar-brand.ev-brand-lockup,
+header .navbar.sticky-active .navbar-brand.ev-brand-lockup {
+    padding: 4px 0 !important;
+}
+
+/* Give page heroes breathing room below the taller tagline header */
+.egrc-home-hero {
+    padding-top: 155px !important;
+}
+.egrc-page-hero {
+    padding-top: 175px !important;
+}
+
+/* Vision / Mission / Core Values cards */
+.egrc-vmv-card {
+    border-radius: 12px;
+    padding: 32px 28px;
+    height: 100%;
+}
+.egrc-vmv-card.is-vision {
+    background: #313e3b;
+    color: #ffffff;
+    border-top: 4px solid #d5d52b;
+}
+.egrc-vmv-card.is-mission {
+    background: #ffffff;
+    color: #313e3b;
+    border: 1px solid rgba(49, 62, 59, 0.12);
+    border-top: 4px solid #006680;
+    box-shadow: 0 10px 28px rgba(49, 62, 59, 0.06);
+}
+.egrc-vmv-card.is-values {
+    background: #f3f8f8;
+    color: #313e3b;
+    border: 1px solid rgba(49, 62, 59, 0.1);
+    border-top: 4px solid #313e3b;
+}
+
+.egrc-founder-photo {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    max-height: 540px;
+    object-fit: cover;
+    object-position: center 15%;
+    display: block;
+}
+
+@media (max-width: 767px) {
+    .ev-brand-tagline {
+        font-size: 9px !important;
+        max-width: 245px;
+    }
+    .egrc-page-hero {
+        padding-top: 150px !important;
+    }
+    .egrc-founder-photo {
+        min-height: 320px;
+        max-height: 420px;
+    }
+}
+/* === ENVISION V3 UPDATES END === */
