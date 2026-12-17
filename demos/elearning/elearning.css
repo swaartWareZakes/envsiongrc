@@ -916,3 +916,116 @@ header .navbar.sticky-active .navbar-brand.ev-brand-lockup {
     }
 }
 /* === ENVISION V4 POLISH END === */
+
+/* === ENVISION V5 FINAL UPDATES START === */
+/* Keep '20 Years+' and '9 Provinces' strictly on one clean line */
+.egrc-stat-tile {
+    padding: 18px 14px !important;
+}
+.egrc-stat-tile .stat-val {
+    font-size: clamp(19px, 1.75vw, 23px) !important;
+    white-space: nowrap !important;
+    letter-spacing: -0.02em;
+}
+
+/* 4-Stage Delivery Methodology cards (Assess to Assure) */
+.egrc-method-card {
+    background: #ffffff;
+    border: 1px solid rgba(49, 62, 59, 0.12);
+    border-radius: 10px;
+    padding: 20px 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    box-shadow: 0 8px 22px rgba(49, 62, 59, 0.05);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.egrc-method-card:hover {
+    transform: translateY(-2px);
+    border-color: #313e3b;
+}
+.egrc-method-num {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    background: #313e3b;
+    color: #d5d52b;
+    font-weight: 700;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Circular social media icon buttons in footer */
+.egrc-social-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+.egrc-social-icons li a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.egrc-social-icons li a:hover {
+    background-color: #d5d52b;
+    border-color: #d5d52b;
+    color: #313e3b !important;
+}
+
+/* Policy document body formatting */
+.egrc-policy-body h4 {
+    font-size: 21px;
+    margin-top: 30px;
+    margin-bottom: 12px;
+    color: var(--dark-gray);
+    font-weight: 700;
+}
+.egrc-policy-body h5 {
+    font-size: 17px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+    color: #006680;
+    font-weight: 700;
+}
+.egrc-policy-body p {
+    font-size: 15px;
+    line-height: 1.75;
+    margin-bottom: 14px;
+    color: #3f4b48;
+}
+.egrc-policy-body ul {
+    padding-left: 22px;
+    margin-bottom: 18px;
+}
+.egrc-policy-body ul li {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 6px;
+    color: #3f4b48;
+}
+.egrc-policy-body table {
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+.egrc-policy-body table thead th,
+.egrc-policy-body table tr:first-child th {
+    background-color: #313e3b;
+    color: #ffffff;
+}
+@media (max-width: 575px) {
+    .egrc-social-icons { justify-content: center; }
+}
+/* === ENVISION V5 FINAL UPDATES END === */
